@@ -1,0 +1,9 @@
+xk@RB15P22:~$ sudo dmesg | grep snd_hda
+[    4.590088] snd_hda_codec_alc269 ehdaudio0D0: ALC256: picked fixup headset-mode (model specified)
+[    4.590167] snd_hda_codec_alc269 ehdaudio0D0: ALC256: SKU not ready 0x40000000
+[    4.590422] snd_hda_codec_alc269 ehdaudio0D0: autoconfig for ALC256: line_outs=1 (0x14/0x0/0x0/0x0/0x0) type:speaker
+[    4.590425] snd_hda_codec_alc269 ehdaudio0D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[    4.590427] snd_hda_codec_alc269 ehdaudio0D0:    hp_outs=1 (0x21/0x0/0x0/0x0/0x0)
+[    4.590429] snd_hda_codec_alc269 ehdaudio0D0:    mono: mono_out=0x0
+[    4.590430] snd_hda_codec_alc269 ehdaudio0D0:    inputs:
+[    4.590432] snd_hda_codec_alc269 ehdaudio0D0:      Headset Mic=0x19
