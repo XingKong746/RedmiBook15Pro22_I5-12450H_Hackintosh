@@ -45,8 +45,9 @@ RedmiBook Pro 15 2022 i5 12450h OpenCore 黑苹果 hackintosh
 原因是i5-12450h的CPUID.1 EBX = 0x00400800，[23:16] = 64。<br/>
 V1_5 补丁把 cpuid_cores_per_package 固定写成 128，XNU 计算 nPThreadsPerCore = 64 / 128 = 0，<br/>
 随后该值被用作除数导致启动直接崩溃。<br/>
-  - 通过我修改的OpenCore可正常启动：[OpenCorePkg](https://github.com/XingKong746/OpenCorePkg)，通用，推荐。<br/>
-  或者使用我针对`i5-12450H`的Patch，不推荐。<br/>
+  - ~通过我修改的OpenCore可正常启动：[OpenCorePkg](https://github.com/XingKong746/OpenCorePkg)，通用，推荐。<br/>
+  或者使用我针对`i5-12450H`的Patch，不推荐。<br/>~
+  - [PR661](https://github.com/acidanthera/OpenCorePkg/pull/661)已解决此问题。
 
 - 在我创建这个EFI的时候WXE项目还没有支持这个特殊的CPU，通过AI查找问题之后，提了一个issue，<br/>
 并附带了问题的最小解决方案 https://github.com/b00t0x/WhateverXe/issues/186 ，<br/>
